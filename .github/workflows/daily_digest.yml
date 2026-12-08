@@ -1,25 +1,30 @@
-name: Daily News Digest 
+name: "Daily News Digest"
 
-on: 
-schedule: 
-- cron: '30 23 \* \* \*' 
-workflow\_dispatch: 
+on:
+  schedule:
+    - cron: "30 23 * * *"
+  workflow_dispatch:
 
-jobs: 
-build: 
-runs-on: ubuntu-latest 
-steps: 
-- name: Checkout repository 
-uses: actions/checkout@v3 
+permissions:
+  contents: write
 
-- name: Set up Python 
-uses: actions/setup-python@v4 
-with: python-version: '3.10' 
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-- name: Fetch news and generate HTML 
-run: python fetch\_news.py
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
 
- - name: Publish to GitHub Pages 
-uses: peaceiris/actions-gh-pages@v3 
-with: 
-github\_token: ${{ secrets.GITHUB\_TOKEN }} publish\_dir: ./
+      - name: Fetch news and generate HTML
+        run: python fetch_news.py
+
+      - name: Publish to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./
