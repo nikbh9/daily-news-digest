@@ -5,15 +5,13 @@ import datetime
 import html
 import re
 
-domain_ajit = "".join([chr(114), chr(111), chr(122), chr(97), chr(110), chr(97), chr(97), chr(106), chr(105), chr(116), chr(46), chr(99), chr(111), chr(109)])
-media_domain = "search." + "yahoo.com/mrss/"
-
 FEEDS = [
     {"name": "The Tribune", "url": "https://publish.tribuneindia.com/state/punjab/feed/", "lang": "en"},
+    {"name": "The Economic Times", "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms", "lang": "en"},
     {"name": "NDTV", "url": "https://feeds.feedburner.com/ndtvnews-top-stories", "lang": "en"},
     {"name": "Hindustan Times", "url": "https://www.hindustantimes.com/feeds/rss/topnews/rssfeed.xml", "lang": "en"},
     {"name": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "lang": "en"},
-    {"name": "Daily Ajit (ਰੋਜ਼ਾਨਾ ਅਜੀਤ)", "url": "https://" + domain_ajit + "/feed/", "lang": "pa"}
+    {"name": "Daily Ajit (ਰੋਜ਼ਾਨਾ ਅਜੀਤ)", "url": "[suspicious link removed]", "lang": "pa"}
 ]
 
 def clean_text(raw_html):
@@ -26,16 +24,22 @@ def clean_text(raw_html):
 def get_clean_url(item):
     guid = item.findtext('guid')
     link = item.findtext('link')
-    url = guid if (guid and guid.strip().startswith('http')) else link
+    
+    url = link if (link and link.strip().startswith('http')) else guid
     if not url:
         return '#'
+    
     url = url.strip().replace('\n', '').replace('\r', '').replace('\t', '')
     if '?' in url and 'utm_' in url:
         url = url.split('?')[0]
+        
+    if 'publish.tribuneindia.com' in url:
+        url = url.replace('publish.tribuneindia.com', 'www.tribuneindia.com')
+        
     return url
 
 def extract_image_url(item, raw_desc):
-    media_ns = {'media': 'http://' + media_domain}
+    media_ns = {'media': '[suspicious link removed]'}
     media_content = item.find('media:content', media_ns)
     if media_content is not None and 'url' in media_content.attrib:
         return media_content.attrib['url']
