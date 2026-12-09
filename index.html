@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Morning News Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0b0f19;
+            --card-bg: #151c2c;
+            --border: rgba(255, 255, 255, 0.08);
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --accent: #38bdf8;
+            --badge-pa-bg: rgba(168, 85, 247, 0.18);
+            --badge-pa-txt: #c084fc;
+            --badge-en-bg: rgba(34, 197, 94, 0.15);
+            --badge-en-txt: #4ade80;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 16px;
+            max-width: 620px;
+            margin-left: auto;
+            margin-right: auto;
+            -webkit-font-smoothing: antialiased;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 14px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            margin: 0 0 6px 0;
+            color: #ffffff;
+            letter-spacing: -0.02em;
+        }
+        .date {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+        .article {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-bottom: 14px;
+            overflow: hidden;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+        .article:active {
+            transform: scale(0.99);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+        .meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.78rem;
+            margin-bottom: 10px;
+        }
+        .source {
+            font-weight: 600;
+            color: var(--accent);
+            letter-spacing: -0.01em;
+        }
+        .badge {
+            padding: 3px 8px;
+            border-radius: 20px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+        .badge-pa {
+            background: var(--badge-pa-bg);
+            color: var(--badge-pa-txt);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+        }
+        .badge-en {
+            background: var(--badge-en-bg);
+            color: var(--badge-en-txt);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+        .img-container {
+            width: 100%;
+            height: 180px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 12px;
+            background-color: #0f172a;
+        }
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin: 0 0 8px 0;
+            line-height: 1.4;
+            letter-spacing: -0.01em;
+        }
+        .title a {
+            color: #f8fafc;
+            text-decoration: none;
+        }
+        .title a:hover {
+            color: var(--accent);
+        }
+        .desc {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin: 0;
+            font-weight: 400;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌅 Daily News Digest</h1>
+        <div class="date">Wednesday, December 09, 2026 • 5:00 AM IST</div>
+    </header>
+    <main>
+
+        <article class="article">
+            <div class="meta">
+                <span class="source">The Tribune</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            
+            <h2 class="title"><a href="https://www.tribuneindia.com/?post_type=news&p=3012959" target="_blank" rel="noopener noreferrer">32,000-page chargesheet filed against ex-Punjab minister Bikram Majithia in drug case</a></h2>
+            <p class="desc">A special investigation team (SIT) of the Punjab Police on Tuesday filed a 32,000-page chargesheet against SAD leader Bikram Singh Majithia in a Mohali court in connection with a 2021 NDPS case. Majithia was booked un...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">The Tribune</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            
+            <h2 class="title"><a href="https://www.tribuneindia.com/?post_type=news&p=3013044" target="_blank" rel="noopener noreferrer">Personally approached PM Modi to revive SAD-BJP alliance, says Sukhbir Badal</a></h2>
+            <p class="desc">Shiromani Akali Dal (SAD) president Sukhbir Singh Badal on Tuesday said he had personally approached PM Narendra Modi to revive the SAD-BJP alliance. He said this while addressing the party’s “Sadbhavna Rally” in Moga...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">The Tribune</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            
+            <h2 class="title"><a href="https://www.tribuneindia.com/?post_type=news&p=3013049" target="_blank" rel="noopener noreferrer">Modi’s guarantees take centre stage, Punjab’s key demands left out at Moga rally</a></h2>
+            <p class="desc">From invoking “Modi ki Guarantee” 14 times to promising development, peace and brotherhood, Prime Minister Narendra Modi and SAD chief Sukhbir Singh Badal used the ‘Sadbhavna’ rally in Moga to focus on employment and ...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">The Tribune</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            
+            <h2 class="title"><a href="https://www.tribuneindia.com/?post_type=news&p=3012802" target="_blank" rel="noopener noreferrer">Ex-Punjab DIG Lalpura alleges security staff stole his expensive pens at PM Modi’s Moga rally</a></h2>
+            <p class="desc">Senior BJP leader, former National Commission for Minorities (NCM) chairman, and retired Punjab Police DIG Iqbal Singh Lalpura has raised serious concerns over security lapses and accountability after two of his expen...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">The Tribune</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            
+            <h2 class="title"><a href="https://www.tribuneindia.com/?post_type=news&p=3012939" target="_blank" rel="noopener noreferrer">Inspired by Mary Kom, Amritsar’s young boxer packs a punch</a></h2>
+            <p class="desc">Showing spunk, Amritsar’s Pawani Sharma clinched a bronze medal in the recently concluded Senior Women’s State Boxing Championship held in Muktsar. The 18-year-old is a student of Khalsa College for Women, Pawani foll...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">The Tribune</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            
+            <h2 class="title"><a href="https://www.tribuneindia.com/?post_type=news&p=3012960" target="_blank" rel="noopener noreferrer">Amritsar: Five-storey gurdwara in Sathiala marks Guru Nanak Dev’s historic visit</a></h2>
+            <p class="desc">Sathiala, a small town situated barely three kilometres from the historic town of Baba Bakala Sahib in Amritsar district, holds a significant place in Sikh history as a place blessed by Sri Guru Nanak Dev’s visit. Acc...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">NDTV</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://c.ndtvimg.com/2026-12/5lq9gviix_amit-shah-and-debbrma_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://www.ndtv.com/india-news/tripuras-tiprasa-accord-back-on-track-after-amit-shah-steps-in-12437412#publisher=newsstand" target="_blank" rel="noopener noreferrer">Tripura's 'Tiprasa Accord' Back On Track After Amit Shah Steps In</a></h2>
+            <p class="desc">The focus area has been amicably resolving issues affecting Tripura's indigenous people around history, land, political rights, economic development, identity, culture and language</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">NDTV</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://c.ndtvimg.com/2026-12/8es4gktdf_how-indian-stock-markets-may-react-after-rbi-mpc-outcome-tomorrow_625x300_03_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-9-december-oil-prices-us-fed-12437290#publisher=newsstand" target="_blank" rel="noopener noreferrer">Stock Market LIVE Updates, Sensex Today: Markets Likely To Open Flat Ahead Of US Fed Decision</a></h2>
+            <p class="desc">Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent Crude Hovers Near $90 As Middle East Risks Offset Supply Concerns.</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">NDTV</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://c.ndtvimg.com/2025-06/n9omtq08_pregnant-women_625x300_01_June_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://www.ndtv.com/india-news/4-rajasthan-women-threaten-suicide-over-kidney-failure-after-c-sections-12437201#publisher=newsstand" target="_blank" rel="noopener noreferrer">4 Women Suffer Kidney Failures After C-Section, Threaten To Burn Self</a></h2>
+            <p class="desc">The protesters demanded an FIR against those responsible, compensation, a government job for a family member and justice for the deceased.</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">NDTV</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://c.ndtvimg.com/2026-09/j75751vk_vikram-misri_625x300_01_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://www.ndtv.com/world-news/khisiyani-billi-india-foreign-secretary-vikram-misris-quip-at-ex-pak-diplomats-remark-over-g20-grievance-12437286#publisher=newsstand" target="_blank" rel="noopener noreferrer">'Khisiyani Billi Khamba...': India's Quip At Ex-Pak Diplomat's G20 Grievance</a></h2>
+            <p class="desc">Prime Minister Narendra Modi is scheduled to attend the 21st G20 Leaders' Summit in Miami on December 14 and 15 at the invitation of US President Donald Trump.</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">NDTV</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://c.ndtvimg.com/2026-12/pt7b5yz47_saudi_625x300_09_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://www.ndtv.com/world-news/saudi-coalition-says-intercepted-2-houthi-missiles-fired-at-riyadh-12436948#publisher=newsstand" target="_blank" rel="noopener noreferrer">Saudi's Iconic Kingdom Tower Damaged In Latest Houthi Strikes, 13 Injured</a></h2>
+            <p class="desc">It marks the third time a building in Riyadh's busy central Olaya district has been hit in less than a week, and the sixth strike on a tall building since November.</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">NDTV</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://c.ndtvimg.com/2026-12/f89zosez4_lawrence-bishnoi-anmol-bishnoi_625x300_08_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://www.ndtv.com/india-news/lawrence-bishnois-father-dies-his-brother-anmol-bishnois-plea-to-attend-funeral-rejected-12435272#publisher=newsstand" target="_blank" rel="noopener noreferrer">Lawrence Bishnoi's Father Dies, His Brother's Plea To Attend Funeral Rejected</a></h2>
+            <p class="desc">The court however, allowed Anmol Bishnoi to attend the funeral through video conferencing for three hours</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">Times of India</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://static.toiimg.com/photo/msid-136573708,imgsize-145454.cms" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://timesofindia.indiatimes.com/india/nia-court-orders-let-chief-hafiz-saeeds-appearance-in-26/11-case/articleshow/136573690.cms" target="_blank" rel="noopener noreferrer">'Publish in Pak newspapers': NIA court orders Hafiz Saeed's appearance in 26/11 case</a></h2>
+            <p class="desc">An NIA court has issued a public proclamation against Hafiz Saeed and others related to the 26/11 Mumbai attacks. The court notes that non-bailable warrants were issued but not executed in Pakistan. The judge observed...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">Times of India</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://static.toiimg.com/photo/msid-136577246,imgsize-60176.cms" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://timesofindia.indiatimes.com/city/nagpur/ncp-sp-likely-to-join-ruling-alliance-in-maha-centre-sule-to-take-call-today-mla-jankar/articleshow/136573298.cms" target="_blank" rel="noopener noreferrer">Supriya Sule to decide today on NCP (SP) joining govts in Maha, Centre: MLA</a></h2>
+            <p class="desc">NCP (SP) MLA Uttamrao Jankar indicated the party may join the Mahayuti government soon. Jankar mentioned that internal discussions will occur regarding their future political stance in Nagpur. He criticized the Congre...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">Times of India</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://static.toiimg.com/photo/msid-136573267,imgsize-1832449.cms" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://timesofindia.indiatimes.com/india/supreme-court-reinstates-ias-officer-who-emptied-stadium-to-walk-dog/articleshow/136573243.cms" target="_blank" rel="noopener noreferrer">Supreme Court reinstates IAS officer who emptied stadium to walk dog</a></h2>
+            <p class="desc">Supreme Court has reinstated IAS officer Rinku Dhugga after quashing her compulsory retirement decision. The court ruled that her performance ratings contradicted the government's justification for her dismissal. Dhug...</p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">Times of India</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://static.toiimg.com/photo/msid-136577890,imgsize-56896.cms" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://timesofindia.indiatimes.com/world/middle-east/world-does-not-need-iranian-oil-us-targets-global-tanker-network-in-iran-crackdown/articleshow/136577826.cms" target="_blank" rel="noopener noreferrer">'World does not need Iranian oil': US targets global tanker network in Iran crackdown</a></h2>
+            <p class="desc"></p>
+        </article>
+    
+        <article class="article">
+            <div class="meta">
+                <span class="source">Times of India</span>
+                <span class="badge badge-en">ENGLISH</span>
+            </div>
+            <div class="img-container"><img src="https://static.toiimg.com/photo/msid-136546506,imgsize-46996.cms" alt="Article image" loading="lazy"></div>
+            <h2 class="title"><a href="https://timesofindia.indiatimes.com/technology/tech-news/in-february-2026-microsoft-ai-ceo-mustafa-suleyman-predicted-that-all-white-collar-jobs-will-be-automated-by-ai-in-around-18-months-nine-months-later-he-has-an-update/articleshow/136546493.cms" target="_blank" rel="noopener noreferrer">Microsoft AI CEO Mustafa Suleyman updates prediction on AI replacing white-collar jobs</a></h2>
+            <p class="desc">Microsoft AI's visionary CEO Mustafa Suleyman has updated his forecast regarding the timeline for AI takeover, now predicting that by the years 2027 or 2028, advanced AI systems could surpass human capabilities. He hi...</p>
+        </article>
+    
+    </main>
+</body>
+</html>
